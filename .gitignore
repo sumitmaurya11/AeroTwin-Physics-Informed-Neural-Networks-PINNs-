@@ -10,3 +10,16 @@ __pycache__/
 
 # VS Code settings
 .vscode/
+
+# Environment variables
+.env
+
+# macOS files
+.DS_Store
+
+# Model files
+*.pkl
+*.pth
+
+# Dataset files
+data/*.csv
