@@ -1,7 +1,22 @@
+# Python virtual environment
 .venv/
+
+# Python generated files
 __pycache__/
+*.py[cod]
+
+# Jupyter files
 .ipynb_checkpoints/
-.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Environment variables
 .env
+
+# macOS files
+.DS_Store
+
+# Model files
 *.pkl
 *.pth
