@@ -1,0 +1,7 @@
+dataset,records,columns
+laminar_train,3441,29
+laminar_val,756,29
+laminar_test,736,29
+turbulent_train,3422,29
+turbulent_val,772,29
+turbulent_test,743,29
