@@ -20,6 +20,3 @@ __pycache__/
 # Model files
 *.pkl
 *.pth
-
-# Dataset files
-data/*.csv

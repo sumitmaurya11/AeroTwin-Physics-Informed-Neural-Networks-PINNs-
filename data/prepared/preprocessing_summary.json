@@ -1,0 +1,14 @@
+{
+    "original_records": 10000,
+    "cleaned_records": 9870,
+    "removed_records": 130,
+    "original_features": 14,
+    "engineered_features": 9,
+    "standardized_features": 6,
+    "final_columns": 29,
+    "normalization": "StandardScaler",
+    "random_state": 42,
+    "split_status": "Provisional",
+    "physical_units_verified": false,
+    "sample_id_meaning_verified": false
+}
